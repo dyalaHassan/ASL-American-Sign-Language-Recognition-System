@@ -1,0 +1,26 @@
+{
+  "mlp": {
+    "accuracy": 99.49,
+    "precision_macro": 99.52,
+    "recall_macro": 99.48,
+    "f1_macro": 99.49
+  },
+  "alexnet": {
+    "accuracy": 100.0,
+    "precision_macro": 100.0,
+    "recall_macro": 100.0,
+    "f1_macro": 100.0
+  },
+  "cnn": {
+    "accuracy": 99.9,
+    "precision_macro": 99.88,
+    "recall_macro": 99.91,
+    "f1_macro": 99.89
+  },
+  "resnet": {
+    "accuracy": 100.0,
+    "precision_macro": 100.0,
+    "recall_macro": 100.0,
+    "f1_macro": 100.0
+  }
+}
